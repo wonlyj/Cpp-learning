@@ -1,0 +1,16 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.exp
+
+# 构建与调试目录
+build/
+Debug/
+Release/
+.vs/
+*.dSYM/
